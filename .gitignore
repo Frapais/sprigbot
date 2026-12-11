@@ -1,0 +1,15 @@
+# colcon workspaces (if you build inside the repository)
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

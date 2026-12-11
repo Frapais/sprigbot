@@ -1,0 +1,15 @@
+# Keep Linux line endings for files that run in Ubuntu, even when cloned on Windows
+*.py      text eol=lf
+*.sh      text eol=lf
+*.xacro   text eol=lf
+*.urdf    text eol=lf
+*.rviz    text eol=lf
+*.xml     text eol=lf
+
+# Binary files
+*.zip     binary
+*.stl     binary
+*.step    binary
+*.pdf     binary
+*.png     binary
+*.jpg     binary
